@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([145a1e0](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/commit/145a1e01eb42e31207c387c3b9a679728f6762ad))
+* **deps:** Scheduled dependency updates ([145a1e0](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/commit/145a1e01eb42e31207c387c3b9a679728f6762ad))
+* **deps:** Scheduled dependency updates ([f7f2bd4](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/commit/f7f2bd4b55f19b7eebe4d4509964c99b501bfd78))
+* **deps:** Scheduled dependency updates ([f7f2bd4](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/commit/f7f2bd4b55f19b7eebe4d4509964c99b501bfd78))
+* **deps:** Scheduled dependency updates ([48e0c50](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/commit/48e0c50738347075746b6f793da3aac84aec14cc))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/digitized_av_packaging/compare/v1.0.6...v1.0.7) (2026-11-19)
 
 
